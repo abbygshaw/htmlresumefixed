@@ -1,0 +1,32 @@
+body {
+    background-color: oldlace ; 
+}
+
+h1,h2,h3 { font-family: "Cambria" , system-ui;}
+
+h1,h3 { 
+    color: darkslategrey} 
+
+
+    h2 { 
+        color: olivedrab;}
+
+p {font-family: "Georgia";}
+p {
+    color: darkolivegreen
+}
+
+a {
+    color: darkolivegreen;
+}
+
+
+li::marker, li {
+    color: darkslategray;
+}
+
+ul {
+    list-style-type: square;
+}
+
+
